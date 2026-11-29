@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T06:25:12Z",
+ "generated": "2026-11-29T06:18:47Z",
  "latest": {
   "pravo-orenburg|russia/orenburg/acts": {
    "attempt": 1,
@@ -13,32 +13,25 @@
    },
    "census": {
     "checked": 2108,
-    "current": 2106,
+    "current": 2108,
     "gone": 0,
-    "held": 2106,
-    "newest_in_repo": "2026-11-25",
-    "pending": 2,
-    "repo": 2106,
+    "held": 2108,
+    "newest_in_repo": "2026-11-27",
+    "pending": 0,
+    "repo": 2108,
     "source_in_scope": 2108
    },
-   "check_id": "ru-pravo-orenburg-20261128T055214Z",
-   "commits": {
-    "count": 2,
-    "from": "07e85fd36f1742e02fac79580682c3749f1fd56a",
-    "to": "3360ed1d7c10ced449a3e268f617d7e233d8caa4"
-   },
+   "check_id": "ru-pravo-orenburg-20261129T054606Z",
+   "commits": null,
    "corpus": "russia/orenburg/acts",
    "error": null,
-   "finished": "2026-11-28T05:53:16Z",
+   "finished": "2026-11-29T05:47:01Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region56: 2108 law-type documents listed (every page read); 2106 held here; 2 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region56: 2108 law-type documents listed (every page read); 2108 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "5600202611270027",
-     "5600202611270028"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -46,29 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "5600202611270027",
-     "5600202611270028"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "2108 law-type documents in block region56; newest published 2026-11-27",
    "source": "pravo-orenburg",
-   "started": "2026-11-28T05:52:14Z",
+   "started": "2026-11-29T05:46:06Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261128-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
