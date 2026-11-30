@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Orenburg Oblast: Official Internet Portal of Legal Information (region56) · `russia/orenburg/acts`
 
-- The official source last read and every act held here checked against it: **2026-11-29 05:47 UTC**.
+- The official source last read and every act held here checked against it: **2026-11-30 05:46 UTC**.
 - Acts held here: 2 108; current at the source: 2 108; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
