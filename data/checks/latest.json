@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:16:50Z",
+ "generated": "2026-12-03T06:16:28Z",
  "latest": {
   "pravo-orenburg|russia/orenburg/acts": {
    "attempt": 1,
@@ -12,26 +12,59 @@
     "sampled": 2
    },
    "census": {
-    "checked": 2108,
+    "checked": 2136,
     "current": 2108,
     "gone": 0,
     "held": 2108,
     "newest_in_repo": "2026-11-27",
-    "pending": 0,
+    "pending": 28,
     "repo": 2108,
-    "source_in_scope": 2108
+    "source_in_scope": 2136
    },
-   "check_id": "ru-pravo-orenburg-20261202T054812Z",
-   "commits": null,
+   "check_id": "ru-pravo-orenburg-20261203T054525Z",
+   "commits": {
+    "count": 2,
+    "from": "806496dccfd5440805dd6cac5bc4a60f71232fff",
+    "to": "3cca6309f965ab52e0d51979432358ed372db3a5"
+   },
    "corpus": "russia/orenburg/acts",
    "error": null,
-   "finished": "2026-12-02T05:49:05Z",
+   "finished": "2026-12-03T05:46:27Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region56: 2108 law-type documents listed (every page read); 2108 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region56: 2136 law-type documents listed (every page read); 2108 held here; 28 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "5600202612020001",
+     "5600202612020002",
+     "5600202612020003",
+     "5600202612020004",
+     "5600202612020005",
+     "5600202612020006",
+     "5600202612020007",
+     "5600202612020008",
+     "5600202612020009",
+     "5600202612020010",
+     "5600202612020011",
+     "5600202612020012",
+     "5600202612020013",
+     "5600202612020014",
+     "5600202612020015",
+     "5600202612020016",
+     "5600202612020017",
+     "5600202612020018",
+     "5600202612020019",
+     "5600202612020020",
+     "5600202612020021",
+     "5600202612020022",
+     "5600202612020023",
+     "5600202612020024",
+     "5600202612020025",
+     "5600202612020026",
+     "5600202612020027",
+     "5600202612020028"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +72,55 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "5600202612020001",
+     "5600202612020002",
+     "5600202612020003",
+     "5600202612020004",
+     "5600202612020005",
+     "5600202612020006",
+     "5600202612020007",
+     "5600202612020008",
+     "5600202612020009",
+     "5600202612020010",
+     "5600202612020011",
+     "5600202612020012",
+     "5600202612020013",
+     "5600202612020014",
+     "5600202612020015",
+     "5600202612020016",
+     "5600202612020017",
+     "5600202612020018",
+     "5600202612020019",
+     "5600202612020020",
+     "5600202612020021",
+     "5600202612020022",
+     "5600202612020023",
+     "5600202612020024",
+     "5600202612020025",
+     "5600202612020026",
+     "5600202612020027",
+     "5600202612020028"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "2108 law-type documents in block region56; newest published 2026-11-27",
+   "snapshot": "2136 law-type documents in block region56; newest published 2026-12-02",
    "source": "pravo-orenburg",
-   "started": "2026-12-02T05:48:12Z",
+   "started": "2026-12-03T05:45:25Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261203-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +129,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 220,
+    "versions_checked": 221,
     "versions_differ": 0
    }
   }
