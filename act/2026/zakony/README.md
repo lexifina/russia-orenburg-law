@@ -1,6 +1,6 @@
 # Orenburg Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 17 versions, from 2026-03-26 (latest in force: 2026-11-27) · <http://publication.pravo.gov.ru/documents/block/region56>
+Законы 2026 · 18 versions, from 2026-03-26 (latest in force: 2026-12-02) · <http://publication.pravo.gov.ru/documents/block/region56>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -10,8 +10,36 @@
 | Закон № 103/45-VIII-ОЗ | [103-45-viii-oz.md](103-45-viii-oz.md) | 1 | 2026-11-25 |
 | Закон № 104/46-VIII-ОЗ | [104-46-viii-oz.md](104-46-viii-oz.md) | 1 | 2026-11-25 |
 | Закон № 105/47-VIII-ОЗ | [105-47-viii-oz.md](105-47-viii-oz.md) | 1 | 2026-11-25 |
+| Закон № 106/50-VIII-ОЗ | [106-50-viii-oz.md](106-50-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 107/51-VIII-ОЗ | [107-51-viii-oz.md](107-51-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 108/52-VIII-ОЗ | [108-52-viii-oz.md](108-52-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 109/53-VIII-ОЗ | [109-53-viii-oz.md](109-53-viii-oz.md) | 1 | 2026-12-02 |
 | Закон № 110/48-VIII-ОЗ | [110-48-viii-oz.md](110-48-viii-oz.md) | 1 | 2026-11-27 |
 | Закон № 111/49-VIII-03 | [111-49-viii-03.md](111-49-viii-03.md) | 1 | 2026-11-27 |
+| Закон № 112/54-VIII-ОЗ | [112-54-viii-oz.md](112-54-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 115/77-VIII-ОЗ | [115-77-viii-oz.md](115-77-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 116/55-VIII-ОЗ | [116-55-viii-oz.md](116-55-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 117/56-VIII-ОЗ | [117-56-viii-oz.md](117-56-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 118/57-VIII-ОЗ | [118-57-viii-oz.md](118-57-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 119/58-VIII-ОЗ | [119-58-viii-oz.md](119-58-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 120/59-VIII-ОЗ | [120-59-viii-oz.md](120-59-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 121/60-VIII-O3 | [121-60-viii-o3.md](121-60-viii-o3.md) | 1 | 2026-12-02 |
+| Закон № 122/61-VIII-ОЗ | [122-61-viii-oz.md](122-61-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 123/62-VIII-ОЗ | [123-62-viii-oz.md](123-62-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 124/63-VIII-ОЗ | [124-63-viii-oz.md](124-63-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 125/64-VIII-ОЗ | [125-64-viii-oz.md](125-64-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 126/65-VIII-ОЗ | [126-65-viii-oz.md](126-65-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 128/66-VIII-ОЗ | [128-66-viii-oz.md](128-66-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 129/76-VIII-ОЗ | [129-76-viii-oz.md](129-76-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 130/67-VIII-ОЗ | [130-67-viii-oz.md](130-67-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 131/68-VIII-ОЗ | [131-68-viii-oz.md](131-68-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 132/69-VIII-ОЗ | [132-69-viii-oz.md](132-69-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 133/70-VIII-ОЗ | [133-70-viii-oz.md](133-70-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 134/71-VIII-ОЗ | [134-71-viii-oz.md](134-71-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 135/72-VIII-ОЗ | [135-72-viii-oz.md](135-72-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 137/73-VIII-ОЗ | [137-73-viii-oz.md](137-73-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 139/74-VIII-ОЗ | [139-74-viii-oz.md](139-74-viii-oz.md) | 1 | 2026-12-02 |
+| Закон № 140/75-VIII-ОЗ | [140-75-viii-oz.md](140-75-viii-oz.md) | 1 | 2026-12-02 |
 | Закон № 1816/761-VII-ОЗ | [1816-761-vii-oz.md](1816-761-vii-oz.md) | 0 |  |
 | Закон № 1818/762-VII-ОЗ | [1818-762-vii-oz.md](1818-762-vii-oz.md) | 0 |  |
 | Закон № 1819/764-VII-ОЗ | [1819-764-vii-oz.md](1819-764-vii-oz.md) | 0 |  |
