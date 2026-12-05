@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:16:51Z",
+ "generated": "2026-12-05T06:35:08Z",
  "latest": {
   "pravo-orenburg|russia/orenburg/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 2136,
     "source_in_scope": 2136
    },
-   "check_id": "ru-pravo-orenburg-20261204T054716Z",
+   "check_id": "ru-pravo-orenburg-20261205T060349Z",
    "commits": null,
    "corpus": "russia/orenburg/acts",
    "error": null,
-   "finished": "2026-12-04T05:48:06Z",
+   "finished": "2026-12-05T06:04:38Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region56: 2136 law-type documents listed (every page read); 2136 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "2136 law-type documents in block region56; newest published 2026-12-02",
    "source": "pravo-orenburg",
-   "started": "2026-12-04T05:47:16Z",
+   "started": "2026-12-05T06:03:49Z",
    "unexplained": 0,
    "update": {
     "parts": []
