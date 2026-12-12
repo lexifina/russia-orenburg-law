@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:09:36Z",
+ "generated": "2026-12-12T15:09:21Z",
  "latest": {
   "pravo-orenburg|russia/orenburg/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-orenburg-20261211T150524Z",
+   "check_id": "ru-pravo-orenburg-20261212T150511Z",
    "commits": null,
    "corpus": "russia/orenburg/acts",
    "error": "RuntimeError: russia-orenburg-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:05:25Z",
+   "finished": "2026-12-12T15:05:13Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-orenburg",
-   "started": "2026-12-11T15:05:24Z",
+   "started": "2026-12-12T15:05:11Z",
    "unexplained": 0,
    "verify": null
   }
